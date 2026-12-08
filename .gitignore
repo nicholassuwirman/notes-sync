@@ -1,0 +1,6 @@
+plan.md
+SETUP.md
+state.json
+*.html
+__pycache__/
+.vscode/
